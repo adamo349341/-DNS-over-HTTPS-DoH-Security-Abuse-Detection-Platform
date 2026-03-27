@@ -1,0 +1,983 @@
+timestamp,domain,domain_length,subdomain_length,entropy,digit_ratio,vowel_ratio,consonant_ratio,unique_char_ratio,hyphen_count,is_nxdomain,label,label_name
+Mar 27 11:40:06,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 11:40:08,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 11:40:10,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 11:40:13,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:40:15,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:40:17,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:40:20,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 11:40:22,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 11:40:24,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 11:40:27,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:35,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:38,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:40,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:44,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 11:40:46,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 11:40:48,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 11:40:50,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:52,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:55,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:40:57,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 11:40:59,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 11:41:01,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 11:41:05,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:07,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:09,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:11,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:14,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:16,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:19,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:21,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:23,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:25,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:28,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:30,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:41:33,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 11:44:23,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:44:28,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:44:33,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:49:35,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 11:49:37,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 11:49:39,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:49:44,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:49:49,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:51:56,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:52:01,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:52:06,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:52:57,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:53:02,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:53:04,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 11:53:07,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 11:54:54,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:54:59,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:55:02,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 11:55:04,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 11:55:05,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 12:02:43,security.ubuntu.com,19,8,3.5111,0.0,0.4118,0.5882,0.6842,0,0,0,Normal
+Mar 27 12:02:43,ma.archive.ubuntu.com,21,2,3.6538,0.0,0.4444,0.5556,0.6667,0,0,0,Normal
+Mar 27 12:02:43,download.opensuse.org,21,8,3.5352,0.0,0.4211,0.5789,0.619,0,0,0,Normal
+Mar 27 12:02:45,motd.ubuntu.com,15,4,3.0566,0.0,0.3846,0.6154,0.6,0,0,0,Normal
+Mar 27 12:02:46,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:02:48,ma.archive.ubuntu.com,21,2,3.6538,0.0,0.4444,0.5556,0.6667,0,0,0,Normal
+Mar 27 12:02:48,security.ubuntu.com,19,8,3.5111,0.0,0.4118,0.5882,0.6842,0,0,0,Normal
+Mar 27 12:02:48,download.opensuse.org,21,8,3.5352,0.0,0.4211,0.5789,0.619,0,0,0,Normal
+Mar 27 12:02:50,motd.ubuntu.com,15,4,3.0566,0.0,0.3846,0.6154,0.6,0,0,0,Normal
+Mar 27 12:02:51,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:03:04,ma.archive.ubuntu.com,21,2,3.6538,0.0,0.4444,0.5556,0.6667,0,0,0,Normal
+Mar 27 12:03:06,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:03:09,ma.archive.ubuntu.com,21,2,3.6538,0.0,0.4444,0.5556,0.6667,0,0,0,Normal
+Mar 27 12:03:11,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:03:24,ma.archive.ubuntu.com,21,2,3.6538,0.0,0.4444,0.5556,0.6667,0,0,0,Normal
+Mar 27 12:03:26,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:03:29,ma.archive.ubuntu.com,21,2,3.6538,0.0,0.4444,0.5556,0.6667,0,0,0,Normal
+Mar 27 12:03:31,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:03:46,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:03:51,esm.ubuntu.com,14,3,3.182,0.0,0.4167,0.5833,0.7143,0,0,0,Normal
+Mar 27 12:04:00,api.github.com,14,3,3.5216,0.0,0.4167,0.5833,0.8571,0,0,0,Normal
+Mar 27 12:04:05,api.github.com,14,3,3.5216,0.0,0.4167,0.5833,0.8571,0,0,0,Normal
+Mar 27 12:05:07,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 12:05:10,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 12:08:41,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 12:08:46,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 12:08:51,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 12:16:03,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 12:17:39,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 12:17:58,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 12:18:04,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:12:49,api.github.com,14,3,3.5216,0.0,0.4167,0.5833,0.8571,0,0,0,Normal
+Mar 27 14:12:49,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 14:12:51,api.github.com,14,3,3.5216,0.0,0.4167,0.5833,0.8571,0,0,0,Normal
+Mar 27 14:12:51,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 14:12:52,api.github.com,14,3,3.5216,0.0,0.4167,0.5833,0.8571,0,0,0,Normal
+Mar 27 14:12:52,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 14:17:18,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:17:20,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:17:22,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 14:17:23,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:17:26,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 14:17:28,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 14:17:31,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:17:32,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:17:34,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:17:36,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:17:39,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 14:17:41,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:17:43,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:17:46,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:17:49,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:17:51,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:17:53,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:17:56,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:17:58,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:18:00,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:18:03,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 14:18:04,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 14:18:06,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 14:18:11,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:18:13,hpo3qxis2vp94kx1h52j.xyz,24,20,4.1368,0.2917,0.125,0.875,0.7917,0,0,4,DGA domains
+Mar 27 14:18:14,ygz8k7nq1d88ub75.xyz,20,16,3.7842,0.35,0.0833,0.9167,0.75,0,0,4,DGA domains
+Mar 27 14:18:16,ygz8k7nq1d88ub75.xyz,20,16,3.7842,0.35,0.0833,0.9167,0.75,0,0,4,DGA domains
+Mar 27 14:18:18,ygz8k7nq1d88ub75.xyz,20,16,3.7842,0.35,0.0833,0.9167,0.75,0,0,4,DGA domains
+Mar 27 14:18:19,vyyuvpl88m0iiwo.xyz,19,15,3.6819,0.1579,0.2667,0.7333,0.7368,0,0,4,DGA domains
+Mar 27 14:18:21,vyyuvpl88m0iiwo.xyz,19,15,3.6819,0.1579,0.2667,0.7333,0.7368,0,0,4,DGA domains
+Mar 27 14:18:23,vyyuvpl88m0iiwo.xyz,19,15,3.6819,0.1579,0.2667,0.7333,0.7368,0,0,4,DGA domains
+Mar 27 14:18:25,3dlkn9039n6yp3sa0d7.xyz,23,19,3.882,0.3913,0.0769,0.9231,0.6957,0,0,4,DGA domains
+Mar 27 14:18:27,9gsbtb3dmgh0p7bhx.xyz,21,17,3.8802,0.1905,0.0,1.0,0.7619,0,0,4,DGA domains
+Mar 27 14:18:29,9gsbtb3dmgh0p7bhx.xyz,21,17,3.8802,0.1905,0.0,1.0,0.7619,0,0,4,DGA domains
+Mar 27 14:18:30,voa1c396dg0t.xyz,16,12,4.0,0.3125,0.2,0.8,1.0,0,0,4,DGA domains
+Mar 27 14:18:32,voa1c396dg0t.xyz,16,12,4.0,0.3125,0.2,0.8,1.0,0,0,4,DGA domains
+Mar 27 14:18:34,elgf09mygb1.xyz,15,11,3.6402,0.2,0.0909,0.9091,0.8667,0,0,4,DGA domains
+Mar 27 14:18:36,elgf09mygb1.xyz,15,11,3.6402,0.2,0.0909,0.9091,0.8667,0,0,4,DGA domains
+Mar 27 14:18:38,ezbiru9qbhd.xyz,15,11,3.6402,0.0667,0.2308,0.7692,0.8667,0,0,4,DGA domains
+Mar 27 14:18:40,ezbiru9qbhd.xyz,15,11,3.6402,0.0667,0.2308,0.7692,0.8667,0,0,4,DGA domains
+Mar 27 14:18:42,ezbiru9qbhd.xyz,15,11,3.6402,0.0667,0.2308,0.7692,0.8667,0,0,4,DGA domains
+Mar 27 14:18:43,no29nc9iqvfwmw.xyz,18,14,3.8366,0.1667,0.1429,0.8571,0.8333,0,0,4,DGA domains
+Mar 27 14:18:45,no29nc9iqvfwmw.xyz,18,14,3.8366,0.1667,0.1429,0.8571,0.8333,0,0,4,DGA domains
+Mar 27 14:18:48,no29nc9iqvfwmw.xyz,18,14,3.8366,0.1667,0.1429,0.8571,0.8333,0,0,4,DGA domains
+Mar 27 14:18:48,mmpk6sxg3p.xyz,14,10,3.3788,0.1429,0.0,1.0,0.7857,0,0,4,DGA domains
+Mar 27 14:18:51,oky7mhtptvk85.xyz,17,13,3.7345,0.1765,0.0769,0.9231,0.8235,0,0,4,DGA domains
+Mar 27 14:18:53,oky7mhtptvk85.xyz,17,13,3.7345,0.1765,0.0769,0.9231,0.8235,0,0,4,DGA domains
+Mar 27 14:18:55,7tqczrbynuc1354fff.xyz,22,18,3.9706,0.2273,0.0625,0.9375,0.7727,0,0,4,DGA domains
+Mar 27 14:18:57,7tqczrbynuc1354fff.xyz,22,18,3.9706,0.2273,0.0625,0.9375,0.7727,0,0,4,DGA domains
+Mar 27 14:18:59,7tqczrbynuc1354fff.xyz,22,18,3.9706,0.2273,0.0625,0.9375,0.7727,0,0,4,DGA domains
+Mar 27 14:19:01,fky6cabtee.xyz,14,10,3.5216,0.0714,0.25,0.75,0.8571,0,0,4,DGA domains
+Mar 27 14:19:03,fky6cabtee.xyz,14,10,3.5216,0.0714,0.25,0.75,0.8571,0,0,4,DGA domains
+Mar 27 14:19:05,avk1gw5o4j63v.xyz,17,13,3.9698,0.2941,0.1818,0.8182,0.9412,0,0,4,DGA domains
+Mar 27 14:19:07,avk1gw5o4j63v.xyz,17,13,3.9698,0.2941,0.1818,0.8182,0.9412,0,0,4,DGA domains
+Mar 27 14:19:09,avk1gw5o4j63v.xyz,17,13,3.9698,0.2941,0.1818,0.8182,0.9412,0,0,4,DGA domains
+Mar 27 14:19:11,cj9jd4n7l9yhtcn0.xyz,20,16,3.8219,0.25,0.0,1.0,0.75,0,0,4,DGA domains
+Mar 27 14:19:13,cj9jd4n7l9yhtcn0.xyz,20,16,3.8219,0.25,0.0,1.0,0.75,0,0,4,DGA domains
+Mar 27 14:19:15,cj9jd4n7l9yhtcn0.xyz,20,16,3.8219,0.25,0.0,1.0,0.75,0,0,4,DGA domains
+Mar 27 14:19:16,cmoejiaadhinabpmbcmlakhmlbnfjpgooccjcell.tunnel-test.com,56,40,4.1468,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:18,cmoejiaadhinabpmbcmlakhmlbnfjpgooccjcell.tunnel-test.com,56,40,4.1468,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:20,cmoejiaadhinabpmbcmlakhmlbnfjpgooccjcell.tunnel-test.com,56,40,4.1468,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:21,hcjfcmclgbpjffjklhmalcfdlakhgkpiikenlhkl.tunnel-test.com,56,40,4.153,0.0,0.1698,0.8302,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:23,fmcfkjkpjcaeocinggejgdhkabgjpidnecinckij.tunnel-test.com,56,40,4.145,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:24,lgmjimglooclfohfaihbjpjaiacpbnblhenonafd.tunnel-test.com,56,40,4.1712,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:19:27,lgmjimglooclfohfaihbjpjaiacpbnblhenonafd.tunnel-test.com,56,40,4.1712,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:19:29,mdmpfnjhjcmpciceijcpdhnlefopphmpdpdpgpgn.tunnel-test.com,56,40,3.9212,0.0,0.1698,0.8302,0.3214,1,0,5,Tunnel domain
+Mar 27 14:19:31,jnacjafpaeogpockagpmmfebkpjipjiacmgacnom.tunnel-test.com,56,40,4.0243,0.0,0.3208,0.6792,0.3393,1,0,5,Tunnel domain
+Mar 27 14:19:33,dboipchjgjjiolgnbmianbdmdkoifbhehlbibifg.tunnel-test.com,56,40,4.1813,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:35,dboipchjgjjiolgnbmianbdmdkoifbhehlbibifg.tunnel-test.com,56,40,4.1813,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:37,pnaealijemfeaehjbebpjabpfkkhhfgogjmifdeo.tunnel-test.com,56,40,4.1773,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:39,pnaealijemfeaehjbebpjabpfkkhhfgogjmifdeo.tunnel-test.com,56,40,4.1773,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:41,pnaealijemfeaehjbebpjabpfkkhhfgogjmifdeo.tunnel-test.com,56,40,4.1773,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:42,ofodldanbhgaeficcgchcecblnefebbeekffbapm.tunnel-test.com,56,40,4.0261,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:19:44,ofodldanbhgaeficcgchcecblnefebbeekffbapm.tunnel-test.com,56,40,4.0261,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:19:46,onieffhdedacjnklmhobkdaofjcoofopljhilcgd.tunnel-test.com,56,40,4.166,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:48,onieffhdedacjnklmhobkdaofjcoofopljhilcgd.tunnel-test.com,56,40,4.166,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:50,bpllcmahamllopgkhccnmiobobflnlopggbigbei.tunnel-test.com,56,40,4.0236,0.0,0.2642,0.7358,0.3393,1,0,5,Tunnel domain
+Mar 27 14:19:50,ofmhgogbchjcfpgganhoonfenjdpfgglodihekfg.tunnel-test.com,56,40,4.095,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:51,apjejfnjibkhhmkhgbkkhabfjjfbfaobjlbbamne.tunnel-test.com,56,40,4.0454,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 14:19:52,apegnjgdfhkmhkionpokoefggipgnldbonffmldf.tunnel-test.com,56,40,4.149,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:53,hhibjigddhgnenganpcolholbhbakfjeiaibblcd.tunnel-test.com,56,40,4.176,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 14:19:54,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 14:19:56,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 14:19:59,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 14:20:01,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 14:20:04,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 14:20:06,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 14:20:09,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:20:12,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:14,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:16,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:17,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 14:20:19,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:21,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:23,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:26,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:20:27,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:20:28,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 14:20:30,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 14:20:32,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 14:20:35,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 14:20:37,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:39,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:41,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:20:44,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:20:51,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:20:56,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:21:01,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:21:06,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:21:12,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:21:17,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:21:22,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:21:27,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:21:32,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:21:37,ztmkgneh.nonexistent-flood.com,30,8,3.9232,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:37,wwqxspff.nonexistent-flood.com,30,8,3.9232,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:38,rxieyaru.nonexistent-flood.com,30,8,3.9899,0.0,0.4074,0.5926,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:38,oayzjtqp.nonexistent-flood.com,30,8,4.0696,0.0,0.3333,0.6667,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:38,ouidfbui.nonexistent-flood.com,30,8,3.8029,0.0,0.4444,0.5556,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:39,xpyluqvq.nonexistent-flood.com,30,8,4.0817,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:39,vgwmbmbd.nonexistent-flood.com,30,8,3.9899,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:40,lzhckdwz.nonexistent-flood.com,30,8,4.0151,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:41,vodkbolm.nonexistent-flood.com,30,8,3.8314,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:42,lkibbahx.nonexistent-flood.com,30,8,4.0151,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:42,xqrtjafm.nonexistent-flood.com,30,8,3.9899,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:43,jehrxlil.nonexistent-flood.com,30,8,3.8981,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:45,jehrxlil.nonexistent-flood.com,30,8,3.8981,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:46,qsrlpvsb.nonexistent-flood.com,30,8,4.0566,0.0,0.2593,0.7407,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:47,ysoqfhap.nonexistent-flood.com,30,8,4.0281,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:48,vbepdtwr.nonexistent-flood.com,30,8,4.0314,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:48,yllswulh.nonexistent-flood.com,30,8,3.9484,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:21:50,ytonecdy.nonexistent-flood.com,30,8,3.6696,0.0,0.3333,0.6667,0.5,1,1,6,NXDOMAIN flood
+Mar 27 14:21:52,ytonecdy.nonexistent-flood.com,30,8,3.6696,0.0,0.3333,0.6667,0.5,1,1,6,NXDOMAIN flood
+Mar 27 14:21:52,fxuomtgt.nonexistent-flood.com,30,8,3.7614,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:54,qdkxqrxe.nonexistent-flood.com,30,8,3.8981,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:56,qdkxqrxe.nonexistent-flood.com,30,8,3.8981,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:21:56,tmfsyufi.nonexistent-flood.com,30,8,3.8314,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:21:58,tmfsyufi.nonexistent-flood.com,30,8,3.8314,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:22:10,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:22:12,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:22:14,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:22:16,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 14:22:17,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:22:19,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 14:22:22,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:22:25,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:22:27,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 14:22:28,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:22:31,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:22:33,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:22:35,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:22:36,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:22:39,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 14:22:42,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:22:44,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:22:46,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 14:22:48,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:22:49,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:22:50,ve2rq7npby8j.xyz,16,12,3.875,0.1875,0.0833,0.9167,0.9375,0,0,4,DGA domains
+Mar 27 14:22:51,7sefitnd6r43.xyz,16,12,4.0,0.25,0.1818,0.8182,1.0,0,0,4,DGA domains
+Mar 27 14:22:51,ocgk890qdc696e.xyz,18,14,3.8366,0.3333,0.1818,0.8182,0.8333,0,0,4,DGA domains
+Mar 27 14:22:52,lshcap6uc452.xyz,16,12,3.875,0.25,0.1818,0.8182,0.9375,0,0,4,DGA domains
+Mar 27 14:22:53,e8ygken64ituz.xyz,17,13,3.7345,0.1765,0.3077,0.6923,0.8235,0,0,4,DGA domains
+Mar 27 14:22:53,krjraqz9ntgxa4cutz.xyz,22,18,3.8797,0.0909,0.1579,0.8421,0.7273,0,0,4,DGA domains
+Mar 27 14:22:54,rwh4umby27gh.xyz,16,12,3.75,0.1875,0.0833,0.9167,0.875,0,0,4,DGA domains
+Mar 27 14:22:55,tpurs09dpwrz6e3.xyz,19,15,3.9321,0.2105,0.1429,0.8571,0.8421,0,0,4,DGA domains
+Mar 27 14:22:55,blz4cm6co5yljos.xyz,19,15,3.7216,0.1579,0.1333,0.8667,0.7368,0,0,4,DGA domains
+Mar 27 14:22:56,ucxay7izk2jtcedty6.xyz,22,18,3.8797,0.1364,0.2222,0.7778,0.7273,0,0,4,DGA domains
+Mar 27 14:22:56,v5bbvszyoj1o0zqz50z.xyz,23,19,3.4971,0.2174,0.1176,0.8824,0.5652,0,0,4,DGA domains
+Mar 27 14:22:57,wyhek1ssraese3.xyz,18,14,3.5305,0.1111,0.2667,0.7333,0.7222,0,0,0,Normal
+Mar 27 14:22:58,59ktw245tmixwf.xyz,18,14,3.7255,0.2778,0.0833,0.9167,0.7778,0,0,4,DGA domains
+Mar 27 14:22:58,h0bk2j2nhc.xyz,14,10,3.5216,0.2143,0.0,1.0,0.8571,0,0,4,DGA domains
+Mar 27 14:22:59,8fewz7j1dzhkt7tq8tnt.xyz,24,20,3.8868,0.2083,0.0556,0.9444,0.7083,0,0,4,DGA domains
+Mar 27 14:23:01,8fewz7j1dzhkt7tq8tnt.xyz,24,20,3.8868,0.2083,0.0556,0.9444,0.7083,0,0,4,DGA domains
+Mar 27 14:23:03,nojfngfhpgjhnglhdkcpladnjeddjngidihmpacp.tunnel-test.com,56,40,4.1238,0.0,0.1887,0.8113,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:03,nmdkbmjdbncoioopmdbbmklecgpcfhlnoajgkhhh.tunnel-test.com,56,40,4.1894,0.0,0.2075,0.7925,0.375,1,0,5,Tunnel domain
+Mar 27 14:23:04,doiimdknclcigpgdfalaeaafmfhfnlhfechhmdgn.tunnel-test.com,56,40,4.0666,0.0,0.2642,0.7358,0.3393,1,0,5,Tunnel domain
+Mar 27 14:23:05,jkcbebgehcoilpehegdljpnfodlobbdpblilikej.tunnel-test.com,56,40,4.0921,0.0,0.283,0.717,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:05,gehjehbmakmmbmegjajniomnapfaoaocpkccbaee.tunnel-test.com,56,40,4.0406,0.0,0.3585,0.6415,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:06,okabkefllmbmikdcamafcnehgikjhkfdncffojec.tunnel-test.com,56,40,4.1385,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:06,bjiadjaejidafpflnbidhnnclfphakenaidcopoa.tunnel-test.com,56,40,4.1234,0.0,0.3396,0.6604,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:07,gojmmmcobegchkkfhapaagpbkhlndidmemmjdogj.tunnel-test.com,56,40,4.2057,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:23:08,gglihgmgpllbalchceclcepjijeelhimoakihmni.tunnel-test.com,56,40,3.9879,0.0,0.3019,0.6981,0.3393,1,0,5,Tunnel domain
+Mar 27 14:23:08,ckceflghfleggceaacjnbkpedcplcklppmfcjegb.tunnel-test.com,56,40,4.0166,0.0,0.2075,0.7925,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:09,iiboifdfceffkkphmjofkefmbbobokodgjlpeiom.tunnel-test.com,56,40,4.0658,0.0,0.3208,0.6792,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:09,blgmkankjddahoacnkcncbpogbijanlkcbhpimjd.tunnel-test.com,56,40,4.1708,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:10,odimhhbificglpgkfammeilnombihalaehcebjba.tunnel-test.com,56,40,4.1672,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:23:11,cjfcldnmhpacclkmfkdhmfecmhfdikdokhgknkop.tunnel-test.com,56,40,4.0636,0.0,0.1698,0.8302,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:11,bipaookmfidaoaogacjecdklfkpgijggbpfapoal.tunnel-test.com,56,40,4.1591,0.0,0.3585,0.6415,0.3571,1,0,5,Tunnel domain
+Mar 27 14:23:12,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 14:23:14,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 14:23:16,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 14:23:18,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 14:23:20,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 14:23:22,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:23:24,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:23:26,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:23:28,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:30,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:32,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:33,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:35,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:36,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:37,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:23:40,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:23:42,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:23:44,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 14:23:46,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:23:47,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:23:52,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:23:57,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:24:02,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:24:07,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:24:12,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:24:17,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:24:23,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:24:28,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:24:33,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:24:38,paqlnkih.nonexistent-flood.com,30,8,4.0402,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:38,anvshepw.nonexistent-flood.com,30,8,4.0151,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:38,ufryzcfy.nonexistent-flood.com,30,8,3.9899,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:24:39,pqqpzdod.nonexistent-flood.com,30,8,3.8696,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:41,pqqpzdod.nonexistent-flood.com,30,8,3.8696,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:42,kwqjpxtm.nonexistent-flood.com,30,8,4.0566,0.0,0.2593,0.7407,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:42,ngmjfezz.nonexistent-flood.com,30,8,3.8817,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:42,rcchcvqo.nonexistent-flood.com,30,8,3.8947,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:24:42,vzwrlnjm.nonexistent-flood.com,30,8,4.0402,0.0,0.2593,0.7407,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:43,hllktyes.nonexistent-flood.com,30,8,3.8729,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:43,pntdzuqt.nonexistent-flood.com,30,8,3.9069,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:24:43,prgojgdd.nonexistent-flood.com,30,8,3.9362,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:24:44,vhlevwuq.nonexistent-flood.com,30,8,4.0566,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:44,zrzwkdeg.nonexistent-flood.com,30,8,4.0566,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:44,fwxkmous.nonexistent-flood.com,30,8,3.8947,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:47,fwxkmous.nonexistent-flood.com,30,8,3.8947,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:47,cezwcjsu.nonexistent-flood.com,30,8,3.9647,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:24:47,kxnmjlpr.nonexistent-flood.com,30,8,3.9736,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:24:47,ldmsiqom.nonexistent-flood.com,30,8,3.7362,0.0,0.3333,0.6667,0.5,1,1,6,NXDOMAIN flood
+Mar 27 14:24:48,exayllty.nonexistent-flood.com,30,8,3.8062,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:48,thpdphmg.nonexistent-flood.com,30,8,3.9232,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:24:48,tivipdsf.nonexistent-flood.com,30,8,3.8314,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:24:49,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 14:24:51,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:24:53,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:24:56,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:24:59,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:25:01,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 14:25:02,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:25:05,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:25:06,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 14:25:09,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:25:11,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:25:13,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:25:14,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 14:25:15,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:25:17,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:25:18,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 14:25:19,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 14:25:20,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:25:22,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 14:25:24,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 14:25:26,8mrya1kp6szy.xyz,16,12,3.5778,0.1875,0.0833,0.9167,0.8125,0,0,4,DGA domains
+Mar 27 14:25:28,8mrya1kp6szy.xyz,16,12,3.5778,0.1875,0.0833,0.9167,0.8125,0,0,4,DGA domains
+Mar 27 14:25:30,6rkezut3j7.xyz,14,10,3.6645,0.2143,0.2,0.8,0.9286,0,0,4,DGA domains
+Mar 27 14:25:31,mpr6bc2wc8zdn.xyz,17,13,3.8522,0.1765,0.0,1.0,0.8824,0,0,1,C2 domains
+Mar 27 14:25:32,4rgeedx1zhqgc26fo7.xyz,22,18,4.0958,0.2273,0.1875,0.8125,0.8182,0,0,1,C2 domains
+Mar 27 14:25:33,hcsm1hhctr75xxiff1fk.xyz,24,20,3.8239,0.1667,0.0526,0.9474,0.6667,0,0,4,DGA domains
+Mar 27 14:25:34,qmrqhtqlu01s.xyz,16,12,3.7028,0.125,0.0769,0.9231,0.875,0,0,4,DGA domains
+Mar 27 14:25:36,o20bj786c3gh.xyz,16,12,4.0,0.375,0.1111,0.8889,1.0,0,0,4,DGA domains
+Mar 27 14:25:38,6iztlr8a8u6y8h4weolm.xyz,24,20,4.0535,0.25,0.2941,0.7059,0.75,0,0,4,DGA domains
+Mar 27 14:25:39,hysrm8zmlki9xa.xyz,18,14,3.7255,0.1111,0.1333,0.8667,0.7778,0,0,4,DGA domains
+Mar 27 14:25:41,9rdu4yvr7dcy.xyz,16,12,3.4528,0.1875,0.0833,0.9167,0.75,0,0,4,DGA domains
+Mar 27 14:25:41,8pzmteq00ogq.xyz,16,12,3.625,0.1875,0.1667,0.8333,0.8125,0,0,4,DGA domains
+Mar 27 14:25:42,vn1y2ueaksu.xyz,15,11,3.6402,0.1333,0.3333,0.6667,0.8667,0,0,4,DGA domains
+Mar 27 14:25:43,v13by2geoicb3.xyz,17,13,3.7345,0.2353,0.25,0.75,0.8235,0,0,4,DGA domains
+Mar 27 14:25:46,v13by2geoicb3.xyz,17,13,3.7345,0.2353,0.25,0.75,0.8235,0,0,4,DGA domains
+Mar 27 14:25:48,v13by2geoicb3.xyz,17,13,3.7345,0.2353,0.25,0.75,0.8235,0,0,4,DGA domains
+Mar 27 14:25:49,peyin162uu7svmf6q6x.xyz,23,19,4.056,0.2609,0.25,0.75,0.7826,0,0,4,DGA domains
+Mar 27 14:25:51,peyin162uu7svmf6q6x.xyz,23,19,4.056,0.2609,0.25,0.75,0.7826,0,0,4,DGA domains
+Mar 27 14:25:54,peyin162uu7svmf6q6x.xyz,23,19,4.056,0.2609,0.25,0.75,0.7826,0,0,4,DGA domains
+Mar 27 14:25:55,3toav9kcwdwhacqfcij.xyz,23,19,4.1429,0.087,0.2,0.8,0.8261,0,0,4,DGA domains
+Mar 27 14:25:57,3toav9kcwdwhacqfcij.xyz,23,19,4.1429,0.087,0.2,0.8,0.8261,0,0,4,DGA domains
+Mar 27 14:26:00,3toav9kcwdwhacqfcij.xyz,23,19,4.1429,0.087,0.2,0.8,0.8261,0,0,4,DGA domains
+Mar 27 14:26:01,picldgmioajbifolbikhijdnaalhifbkaoppmlji.tunnel-test.com,56,40,4.204,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:03,picldgmioajbifolbikhijdnaalhifbkaoppmlji.tunnel-test.com,56,40,4.204,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:05,picldgmioajbifolbikhijdnaalhifbkaoppmlji.tunnel-test.com,56,40,4.204,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:07,djgeifdpilpehndkjipphfekbgaoojmckkjklldb.tunnel-test.com,56,40,4.2317,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:09,djgeifdpilpehndkjipphfekbgaoojmckkjklldb.tunnel-test.com,56,40,4.2317,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:11,djgeifdpilpehndkjipphfekbgaoojmckkjklldb.tunnel-test.com,56,40,4.2317,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:13,dhoidladgdojfkgoplcfpbgjmbchmanpjnbigecc.tunnel-test.com,56,40,4.2557,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:15,dhoidladgdojfkgoplcfpbgjmbchmanpjnbigecc.tunnel-test.com,56,40,4.2557,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:17,dhoidladgdojfkgoplcfpbgjmbchmanpjnbigecc.tunnel-test.com,56,40,4.2557,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:19,mfkiiifhpipgpppfgkjoiihfnodoaighpigjbjao.tunnel-test.com,56,40,4.0906,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:21,mfkiiifhpipgpppfgkjoiihfnodoaighpigjbjao.tunnel-test.com,56,40,4.0906,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:23,mfkiiifhpipgpppfgkjoiihfnodoaighpigjbjao.tunnel-test.com,56,40,4.0906,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:25,alkhpjkagkphdfdflbbjifbnbklmjbiiokjhgdhj.tunnel-test.com,56,40,4.2252,0.0,0.1887,0.8113,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:27,alkhpjkagkphdfdflbbjifbnbklmjbiiokjhgdhj.tunnel-test.com,56,40,4.2252,0.0,0.1887,0.8113,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:29,alkhpjkagkphdfdflbbjifbnbklmjbiiokjhgdhj.tunnel-test.com,56,40,4.2252,0.0,0.1887,0.8113,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:31,plkkogajeppokdelafhchggchaimpccmfbmmnfmp.tunnel-test.com,56,40,4.173,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:33,plkkogajeppokdelafhchggchaimpccmfbmmnfmp.tunnel-test.com,56,40,4.173,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:35,plkkogajeppokdelafhchggchaimpccmfbmmnfmp.tunnel-test.com,56,40,4.173,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:37,fbfjicacihfjkfddbnclojhlacpbncpoopfaoglc.tunnel-test.com,56,40,4.153,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:39,fbfjicacihfjkfddbnclojhlacpbncpoopfaoglc.tunnel-test.com,56,40,4.153,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:41,fbfjicacihfjkfddbnclojhlacpbncpoopfaoglc.tunnel-test.com,56,40,4.153,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:42,mmiafnbpoionpljghlhckinkoplgaelkafjojlel.tunnel-test.com,56,40,4.126,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:26:45,mmiafnbpoionpljghlhckinkoplgaelkafjojlel.tunnel-test.com,56,40,4.126,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:26:47,mmiafnbpoionpljghlhckinkoplgaelkafjojlel.tunnel-test.com,56,40,4.126,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 14:26:48,mngciajjdepncfhfjfpbpnljkacaocpblanakdpl.tunnel-test.com,56,40,4.1537,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:50,mngciajjdepncfhfjfpbpnljkacaocpblanakdpl.tunnel-test.com,56,40,4.1537,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:52,idohjeppjlpnmingcjckepihiopfpjejcpfkmnco.tunnel-test.com,56,40,3.9931,0.0,0.2642,0.7358,0.3393,1,0,5,Tunnel domain
+Mar 27 14:26:53,dkeacffijhpjpabpndipaojklonegkoknpceenjf.tunnel-test.com,56,40,4.1351,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 14:26:54,mcmmmkbaacfkinhjoknogkanmklbfhfijmncjgoi.tunnel-test.com,56,40,4.0476,0.0,0.2453,0.7547,0.3393,1,0,5,Tunnel domain
+Mar 27 14:26:56,mcmmmkbaacfkinhjoknogkanmklbfhfijmncjgoi.tunnel-test.com,56,40,4.0476,0.0,0.2453,0.7547,0.3393,1,0,5,Tunnel domain
+Mar 27 14:26:58,mcmmmkbaacfkinhjoknogkanmklbfhfijmncjgoi.tunnel-test.com,56,40,4.0476,0.0,0.2453,0.7547,0.3393,1,0,5,Tunnel domain
+Mar 27 14:26:59,dobmckiapcdobbincblpeodmcpkdmhlnmomobeoo.tunnel-test.com,56,40,3.8968,0.0,0.3019,0.6981,0.3214,1,0,5,Tunnel domain
+Mar 27 14:27:02,dobmckiapcdobbincblpeodmcpkdmhlnmomobeoo.tunnel-test.com,56,40,3.8968,0.0,0.3019,0.6981,0.3214,1,0,5,Tunnel domain
+Mar 27 14:27:03,jgmalcpandfjbodeamifalhmkhglfbdhhmedfkgc.tunnel-test.com,56,40,4.2247,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 14:27:04,phboinmhjlabjbbnkhagliifjggonmcfcgmfjcpe.tunnel-test.com,56,40,4.1843,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 14:27:05,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 14:27:07,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 14:27:09,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 14:27:11,api-sync-service.info,21,16,3.6897,0.0,0.3889,0.6111,0.6667,2,0,1,C2 domains
+Mar 27 14:27:14,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 14:27:16,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 14:27:18,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:27:20,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:27:22,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:27:23,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 14:27:25,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:27:27,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:27:30,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 14:27:32,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 14:27:34,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 14:27:36,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 14:27:37,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 14:27:39,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 14:27:40,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 14:27:42,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 14:27:44,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:27:49,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:27:54,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 14:27:59,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:28:04,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:28:09,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:28:14,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:28:19,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:28:24,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 14:28:29,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 14:28:34,yrplatji.nonexistent-flood.com,30,8,4.0566,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:28:34,wnvqjewp.nonexistent-flood.com,30,8,4.0151,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:28:34,rwxmhpbq.nonexistent-flood.com,30,8,4.1484,0.0,0.2593,0.7407,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:34,kwoueaal.nonexistent-flood.com,30,8,3.9362,0.0,0.4444,0.5556,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:35,wwsezvai.nonexistent-flood.com,30,8,3.9899,0.0,0.3704,0.6296,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:35,lgrxmtmv.nonexistent-flood.com,30,8,3.8981,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:35,xhmflumv.nonexistent-flood.com,30,8,3.9232,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:35,ekrgvoxt.nonexistent-flood.com,30,8,3.9111,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:35,lspbypwn.nonexistent-flood.com,30,8,3.9736,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:35,gfvwnfwz.nonexistent-flood.com,30,8,3.9484,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:36,uadcojds.nonexistent-flood.com,30,8,3.8696,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:36,pffvppsz.nonexistent-flood.com,30,8,3.8981,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:36,vxktwnzf.nonexistent-flood.com,30,8,3.9484,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:36,oridmfao.nonexistent-flood.com,30,8,3.7647,0.0,0.4074,0.5926,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:28:36,dtqxhwdc.nonexistent-flood.com,30,8,3.8981,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:36,yekprkxx.nonexistent-flood.com,30,8,3.9647,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:37,pzjnocgp.nonexistent-flood.com,30,8,3.9199,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 14:28:37,szwbziuv.nonexistent-flood.com,30,8,4.0817,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 14:28:37,tbatlubt.nonexistent-flood.com,30,8,3.8281,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 14:28:37,zlmfwnnd.nonexistent-flood.com,30,8,3.7866,0.0,0.2593,0.7407,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 14:40:46,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 14:40:47,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 14:49:25,connectivity-check.ubuntu.com,29,18,3.6899,0.0,0.3462,0.6538,0.5172,1,0,0,Normal
+Mar 27 14:49:30,connectivity-check.ubuntu.com,29,18,3.6899,0.0,0.3462,0.6538,0.5172,1,0,0,Normal
+Mar 27 14:49:36,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 14:49:41,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 14:49:41,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 14:49:44,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 14:49:45,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 16:56:13,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 17:02:11,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 17:02:15,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 17:02:16,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 17:02:17,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 17:30:23,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:24,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 17:30:26,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 17:30:28,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:31,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:33,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:36,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:39,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 17:30:41,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 17:30:43,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:44,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:30:46,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 17:30:48,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 17:30:50,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 17:30:52,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 17:30:53,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 17:30:56,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 17:30:58,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 17:31:01,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 17:31:03,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 17:31:06,537ajsrq0c80vvtn0gi.xyz,23,19,4.2299,0.3043,0.1333,0.8667,0.8696,0,0,4,DGA domains
+Mar 27 17:31:06,f6bziwiyht1g4f8jjqs.xyz,23,19,4.0888,0.1739,0.1111,0.8889,0.7826,0,0,4,DGA domains
+Mar 27 17:31:07,30wne1ipa1vcql8vf.xyz,21,17,4.2018,0.2381,0.2,0.8,0.9048,0,0,4,DGA domains
+Mar 27 17:31:08,8vl5lu3849tae1.xyz,18,14,3.9477,0.3889,0.3,0.7,0.8889,0,0,4,DGA domains
+Mar 27 17:31:08,ngfrqwt0znq.xyz,15,11,3.5069,0.0667,0.0,1.0,0.8,0,0,4,DGA domains
+Mar 27 17:31:09,d4zfpvxiokyq.xyz,16,12,3.625,0.0625,0.1429,0.8571,0.8125,0,0,4,DGA domains
+Mar 27 17:31:09,84ag2ezdeox3idkz75ec.xyz,24,20,4.0221,0.25,0.3529,0.6471,0.75,0,0,4,DGA domains
+Mar 27 17:31:10,uwv1tfns1ii7.xyz,16,12,3.75,0.1875,0.25,0.75,0.875,0,0,4,DGA domains
+Mar 27 17:31:10,rj4fastokevpbc9p69b.xyz,23,19,4.2627,0.1739,0.1667,0.8333,0.8696,0,0,4,DGA domains
+Mar 27 17:31:11,4v7ol24ynhx3tvoq2.xyz,21,17,3.8209,0.2857,0.1429,0.8571,0.7143,0,0,4,DGA domains
+Mar 27 17:31:12,fj6rpbgukxo49sbv1v.xyz,22,18,4.1867,0.1818,0.1176,0.8824,0.8636,0,0,4,DGA domains
+Mar 27 17:31:12,tvi9cnj95j56i453tnv.xyz,23,19,3.7951,0.3478,0.1429,0.8571,0.6522,0,0,4,DGA domains
+Mar 27 17:31:13,zikjzpup7ewyzxde0xe.xyz,23,19,3.5884,0.087,0.25,0.75,0.6087,0,0,0,Normal
+Mar 27 17:31:13,5awpac27fjvl4tj2.xyz,20,16,4.0219,0.25,0.1429,0.8571,0.85,0,0,1,C2 domains
+Mar 27 17:31:14,916msubhbgqgytfkl.xyz,21,17,4.1066,0.1429,0.0588,0.9412,0.8571,0,0,4,DGA domains
+Mar 27 17:31:14,ekipifdpiokgkdhgkolhdlgmdfhljehgocbpcjck.tunnel-test.com,56,40,4.1667,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:15,mehkknjibfgkgddmknckmepbocemcoijapnpbkng.tunnel-test.com,56,40,4.1285,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 17:31:16,egggmmgbibgngijoikgmkeefkgihdjgobokjdcjp.tunnel-test.com,56,40,4.0144,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:16,cdobfnoelodpjllefamomnlcdpgonhmofmmggipn.tunnel-test.com,56,40,4.0072,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:17,haddaiooginiphmliccchfaaobahpljhbnbbjlbd.tunnel-test.com,56,40,4.1227,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:17,jcakjnikpieofalknpihjjaoejnaimlnpmkmpmam.tunnel-test.com,56,40,3.9412,0.0,0.3208,0.6792,0.3214,1,0,5,Tunnel domain
+Mar 27 17:31:18,eebpbkmcfjnmgdlckmoobepfhmcanmhmnjlmohjd.tunnel-test.com,56,40,4.0753,0.0,0.2075,0.7925,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:18,bbagphpfljhlalbhfeloabepomaljpabdcjhgkoh.tunnel-test.com,56,40,4.0958,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:19,elffflnofehcglijjhijfkbidcjdfjkdabmkicej.tunnel-test.com,56,40,4.0993,0.0,0.2453,0.7547,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:20,ljjddbjcfilbmkhmbadbbmdedmfcchcaeidhfoke.tunnel-test.com,56,40,4.0623,0.0,0.2264,0.7736,0.3393,1,0,5,Tunnel domain
+Mar 27 17:31:20,ipfhhfchooejmacoeiephmgbnlnibpfeegcpefnl.tunnel-test.com,56,40,4.0104,0.0,0.3208,0.6792,0.3393,1,0,5,Tunnel domain
+Mar 27 17:31:21,ephmggiojogaocmkjhigjpdfeljognoliepkfleb.tunnel-test.com,56,40,4.1573,0.0,0.3208,0.6792,0.375,1,0,5,Tunnel domain
+Mar 27 17:31:21,jddeechohmccjmeomdkkbenchomoklgepooaigpl.tunnel-test.com,56,40,4.0386,0.0,0.3208,0.6792,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:22,pjonpkpnpggjadlpihgdmmofipadiklegdlddpcf.tunnel-test.com,56,40,4.1121,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 17:31:22,iglaeabnkkcfidaoloejcmbpkgcbnjfkclflhbdn.tunnel-test.com,56,40,4.2029,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 17:31:23,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 17:31:25,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 17:31:27,api-sync-service.info,21,16,3.6897,0.0,0.3889,0.6111,0.6667,2,0,1,C2 domains
+Mar 27 17:31:29,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 17:31:31,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 17:31:33,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 17:31:35,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 17:31:36,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 17:31:38,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 17:31:40,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 17:31:42,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 17:31:44,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 17:31:45,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 17:31:47,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 17:31:49,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 17:31:51,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 17:31:53,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 17:31:55,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 17:31:56,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 17:31:58,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:32:03,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 17:32:08,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 17:32:13,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:32:18,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:32:23,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:32:28,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 17:32:33,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 17:32:38,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:32:43,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 17:32:48,iktwxqxe.nonexistent-flood.com,30,8,3.8729,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:48,skmgtnax.nonexistent-flood.com,30,8,3.8817,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:48,qymteoax.nonexistent-flood.com,30,8,3.8444,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:49,uggbrcnn.nonexistent-flood.com,30,8,3.9199,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:32:49,ufcsvwbh.nonexistent-flood.com,30,8,4.0817,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:32:49,nghjkisc.nonexistent-flood.com,30,8,3.9736,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:32:49,celyalhr.nonexistent-flood.com,30,8,3.9647,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:32:49,ccbkjbej.nonexistent-flood.com,30,8,3.8981,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:49,yyuijkng.nonexistent-flood.com,30,8,4.0402,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:32:50,kdusmsnc.nonexistent-flood.com,30,8,3.8151,0.0,0.2963,0.7037,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 17:32:50,lleukyxh.nonexistent-flood.com,30,8,3.9647,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:32:50,cgaktkot.nonexistent-flood.com,30,8,3.8281,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:50,xoeieqzx.nonexistent-flood.com,30,8,3.7362,0.0,0.4074,0.5926,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 17:32:50,ivfojqcj.nonexistent-flood.com,30,8,3.8947,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:50,quvfyvav.nonexistent-flood.com,30,8,4.0566,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:32:51,pzovmoox.nonexistent-flood.com,30,8,3.76,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:51,saucqqfo.nonexistent-flood.com,30,8,3.8947,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:51,hvmmnbdr.nonexistent-flood.com,30,8,3.9484,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:32:51,jpnajmof.nonexistent-flood.com,30,8,3.8532,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:32:51,zqyyyazj.nonexistent-flood.com,30,8,4.0566,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:33:04,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 17:33:06,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 17:33:07,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 17:33:10,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:33:12,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 17:33:13,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 17:33:15,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 17:33:17,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:33:18,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 17:33:21,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 17:33:24,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 17:33:26,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:33:28,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 17:33:30,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 17:33:32,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 17:33:34,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 17:33:36,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 17:33:38,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 17:33:39,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 17:33:41,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 17:33:42,d03ad205xs7q879r24y.xyz,23,19,4.0018,0.4783,0.0909,0.9091,0.7391,0,0,4,DGA domains
+Mar 27 17:33:43,533ald6dm0t358c.xyz,19,15,3.7871,0.4211,0.1,0.9,0.7895,0,0,4,DGA domains
+Mar 27 17:33:43,e9uwgbnrg0p.xyz,15,11,3.7736,0.1333,0.1667,0.8333,0.9333,0,0,4,DGA domains
+Mar 27 17:33:44,44rxh8lfqkmsgeds6nt.xyz,23,19,4.2627,0.1739,0.0556,0.9444,0.8696,0,0,4,DGA domains
+Mar 27 17:33:44,jl936e4he9ioabhj94r.xyz,23,19,3.969,0.3043,0.3333,0.6667,0.7391,0,0,4,DGA domains
+Mar 27 17:33:45,oue60mg7yyut2.xyz,17,13,3.6901,0.2353,0.3333,0.6667,0.8235,0,0,4,DGA domains
+Mar 27 17:33:46,c8gae0s408r4mv.xyz,18,14,3.8366,0.3333,0.1818,0.8182,0.8333,0,0,4,DGA domains
+Mar 27 17:33:46,igqrjcafim53.xyz,16,12,3.875,0.125,0.2308,0.7692,0.9375,0,0,4,DGA domains
+Mar 27 17:33:47,y8kdf03ew6q87jg7.xyz,20,16,4.0219,0.35,0.0833,0.9167,0.85,0,0,4,DGA domains
+Mar 27 17:33:47,a2ur1q1n035p1le.xyz,19,15,3.9977,0.3684,0.2727,0.7273,0.8947,0,0,4,DGA domains
+Mar 27 17:33:48,xf8le573jeq17zg.xyz,19,15,3.8269,0.3158,0.1667,0.8333,0.7895,0,0,4,DGA domains
+Mar 27 17:33:48,w9cxumt009b.xyz,15,11,3.5069,0.2667,0.1,0.9,0.8,0,0,4,DGA domains
+Mar 27 17:33:49,62nyzll4avqa.xyz,16,12,3.5,0.1875,0.1667,0.8333,0.75,0,0,4,DGA domains
+Mar 27 17:33:50,qmlgozyl2kdfl.xyz,17,13,3.5725,0.0588,0.0667,0.9333,0.7647,0,0,4,DGA domains
+Mar 27 17:33:50,ipsfylh28uyp6ls82w.xyz,22,18,3.7888,0.2273,0.125,0.875,0.6818,0,0,4,DGA domains
+Mar 27 17:33:51,cfelddgjbenafpjchpdbaaocbkjaibdldjmhjoam.tunnel-test.com,56,40,4.1894,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:51,cjikkjofnmnmdlgapabkgenkkdebbhbhppmjbiid.tunnel-test.com,56,40,4.2252,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:52,cbdmkmdplponadlhlpgkknpiclnkigamapoofaeh.tunnel-test.com,56,40,4.1315,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 17:33:52,pglghccbninflpndgmicmekpjjpbpnlhjhjclfpi.tunnel-test.com,56,40,4.0794,0.0,0.1509,0.8491,0.3571,1,0,5,Tunnel domain
+Mar 27 17:33:53,jmhdikekfddlfjcijlipjlfgficcpaaegmdakegd.tunnel-test.com,56,40,4.1468,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 17:33:54,pnfaiiefofmldnekfndmfofnolaijjoefjgookme.tunnel-test.com,56,40,3.9262,0.0,0.3585,0.6415,0.3393,1,0,5,Tunnel domain
+Mar 27 17:33:54,jkdpeepaakpfkefpkplomhfondilfaigajbjlamc.tunnel-test.com,56,40,4.1894,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:55,addcdpleifflllcfcjeoolpfdiahmebamnjcgpkl.tunnel-test.com,56,40,4.1395,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:55,dhpgllpjabmogbcggpmlkneohbhcnffpceglgmed.tunnel-test.com,56,40,4.0976,0.0,0.1887,0.8113,0.3571,1,0,5,Tunnel domain
+Mar 27 17:33:56,ddpnbcghlijbnollnojfmfhemdnlombpfelejppc.tunnel-test.com,56,40,4.0367,0.0,0.2075,0.7925,0.3393,1,0,5,Tunnel domain
+Mar 27 17:33:56,abcoanjejekphojdnfjdcpalamikcomiljjalcfp.tunnel-test.com,56,40,4.111,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 17:33:57,hbhilpcolgepkegekieldgmjhfpajddlbpiemfai.tunnel-test.com,56,40,4.2174,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:57,pojdnkegigljfnkepnbpobjokgabdmkmopddolbg.tunnel-test.com,56,40,4.0906,0.0,0.2453,0.7547,0.3571,1,0,5,Tunnel domain
+Mar 27 17:33:58,bnkmgecglccaflkjocdjiblhhmhgmjmkiahfpbge.tunnel-test.com,56,40,4.2182,0.0,0.2075,0.7925,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:59,hefdjgpdbfcgihelnaljifcldilmeelajhmpijhk.tunnel-test.com,56,40,4.1726,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 17:33:59,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 17:34:01,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 17:34:03,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 17:34:05,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 17:34:07,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 17:34:09,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 17:34:11,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 17:34:12,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 17:34:14,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 17:34:16,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 17:34:18,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 17:34:19,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 17:34:20,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 17:34:21,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 17:34:23,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 17:34:24,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:34:30,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:34:35,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 17:34:40,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:34:45,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:34:50,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 17:34:55,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 17:35:00,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 17:35:05,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 17:35:10,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 17:35:15,cvocaqau.nonexistent-flood.com,30,8,3.9362,0.0,0.4074,0.5926,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:35:15,jwjiesxn.nonexistent-flood.com,30,8,3.8151,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:15,ewkcfyfo.nonexistent-flood.com,30,8,3.8444,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:35:15,lkhipfic.nonexistent-flood.com,30,8,3.9232,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:35:15,gkhgomzf.nonexistent-flood.com,30,8,3.9614,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:35:15,yuxpazxt.nonexistent-flood.com,30,8,4.0314,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:16,topcarsq.nonexistent-flood.com,30,8,3.9362,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:35:16,ysazrhxi.nonexistent-flood.com,30,8,4.0817,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:16,uhkrbfmq.nonexistent-flood.com,30,8,4.1484,0.0,0.2963,0.7037,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 17:35:16,uslgpnlc.nonexistent-flood.com,30,8,3.8817,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:35:16,yixvtifu.nonexistent-flood.com,30,8,3.8981,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 17:35:16,uiabvhxg.nonexistent-flood.com,30,8,4.1484,0.0,0.3704,0.6296,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,vaevkysa.nonexistent-flood.com,30,8,3.9899,0.0,0.3704,0.6296,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,wwqgdvwu.nonexistent-flood.com,30,8,4.0566,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,thcxdurj.nonexistent-flood.com,30,8,3.9899,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,uioawtkr.nonexistent-flood.com,30,8,4.0029,0.0,0.4074,0.5926,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,ajfeimqv.nonexistent-flood.com,30,8,3.9899,0.0,0.3704,0.6296,0.6,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,zeunmutc.nonexistent-flood.com,30,8,3.7899,0.0,0.3704,0.6296,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:17,brgwnlwh.nonexistent-flood.com,30,8,4.0402,0.0,0.2593,0.7407,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 17:35:18,edgkfcyb.nonexistent-flood.com,30,8,3.9899,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:43:01,api.snapcraft.io,16,3,3.3278,0.0,0.4286,0.5714,0.6875,0,0,0,Normal
+Mar 27 18:48:18,pool.ntp.org,12,4,2.8554,0.0,0.3,0.7,0.6667,0,0,0,Normal
+Mar 27 18:49:38,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:49:39,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:49:40,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:49:41,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:54:59,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:00,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:13,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:15,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:15,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:16,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:18,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 18:55:57,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:55:58,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 18:56:01,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 18:56:03,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 18:56:06,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 18:56:07,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 18:56:09,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 18:56:11,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 18:56:13,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 18:56:15,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:56:18,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:56:20,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 18:56:22,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 18:56:25,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 18:56:26,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:56:29,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:56:30,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:56:32,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:56:35,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:56:36,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 18:56:39,h47id54chqgf0.xyz,17,13,3.8522,0.2941,0.0909,0.9091,0.8824,0,0,4,DGA domains
+Mar 27 18:56:39,9c2lk7xpx4.xyz,14,10,3.4677,0.2857,0.0,1.0,0.8571,0,0,1,C2 domains
+Mar 27 18:56:40,u28vtpduazb5xbcp9.xyz,21,17,3.9161,0.1905,0.1875,0.8125,0.7619,0,0,4,DGA domains
+Mar 27 18:56:40,3qqsnjw7jlpnsoqfmiy.xyz,23,19,3.969,0.087,0.1,0.9,0.7391,0,0,4,DGA domains
+Mar 27 18:56:41,t2dr0iyu63234rfw.xyz,20,16,3.9219,0.35,0.1667,0.8333,0.8,0,0,4,DGA domains
+Mar 27 18:56:42,yaen03q2zjrfo1ivp.xyz,21,17,4.2018,0.1905,0.25,0.75,0.9048,0,0,4,DGA domains
+Mar 27 18:56:42,zaqzpzvt5ukyds.xyz,18,14,3.6144,0.0556,0.125,0.875,0.7778,0,0,4,DGA domains
+Mar 27 18:56:43,k8nrqdqb42f.xyz,15,11,3.7736,0.2,0.0,1.0,0.9333,0,0,4,DGA domains
+Mar 27 18:56:43,obhxfeyuitil7pa.xyz,19,15,3.9321,0.0526,0.3529,0.6471,0.8421,0,0,4,DGA domains
+Mar 27 18:56:44,948scmz7p7n47djzbzen.xyz,24,20,3.8868,0.2917,0.0625,0.9375,0.7083,0,0,4,DGA domains
+Mar 27 18:56:45,f0cjsuck8l2jdxcf3.xyz,21,17,3.8802,0.1905,0.0625,0.9375,0.7619,0,0,4,DGA domains
+Mar 27 18:56:45,puruhpc7pko9ccid1.xyz,21,17,3.8442,0.1429,0.2353,0.7647,0.7619,0,0,4,DGA domains
+Mar 27 18:56:46,dfv1qxj3o2ahaib3c5y.xyz,23,19,4.1757,0.2174,0.2353,0.7647,0.8261,0,0,4,DGA domains
+Mar 27 18:56:46,6nr7o498kpa3fh.xyz,18,14,4.1699,0.3333,0.1818,0.8182,1.0,0,0,4,DGA domains
+Mar 27 18:56:47,84azsjwhx9u7h674.xyz,20,16,3.8219,0.35,0.1667,0.8333,0.75,0,0,4,DGA domains
+Mar 27 18:56:48,dpnoinjjhkkknjgakifdpopklhkeafbmheaedfba.tunnel-test.com,56,40,4.2,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:48,fdgndnpobpndolmfjakoapegklijehhakcnkdljh.tunnel-test.com,56,40,4.213,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:49,bmfkbihjepdgekphdciboonldkjoigkglpnfokah.tunnel-test.com,56,40,4.2492,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:49,iiijjddhgenffblgofnmoonihfjpiifkogmnmjlb.tunnel-test.com,56,40,4.0706,0.0,0.283,0.717,0.3571,1,0,5,Tunnel domain
+Mar 27 18:56:50,ffjopcodjnneankgdnomhaeogalbjmbhkbndahlm.tunnel-test.com,56,40,4.1325,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 18:56:51,elgppfjpjgalagnkljpgjmlejpneofiecpnemepc.tunnel-test.com,56,40,3.8655,0.0,0.2642,0.7358,0.3214,1,0,5,Tunnel domain
+Mar 27 18:56:51,iilkhaciddabjlamoaaiomikonmmpnlaaepfgena.tunnel-test.com,56,40,4.0648,0.0,0.4151,0.5849,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:52,fddchclchdfpbhhddgmbkmonjmedmffiadkmidfi.tunnel-test.com,56,40,4.0906,0.0,0.1887,0.8113,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:52,egphopglkhhidlhpiofpdmgoalpgiaaajkpejnip.tunnel-test.com,56,40,4.108,0.0,0.3208,0.6792,0.3571,1,0,5,Tunnel domain
+Mar 27 18:56:53,hfpjpfldacfohmmgjgjbaookgfhoffeiajkflcfa.tunnel-test.com,56,40,4.1485,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:54,oanhkpfnkefepoacgefealcjodggakappmbcnbbl.tunnel-test.com,56,40,4.1063,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 18:56:54,dbcmjakdmeookjekkobjkklgbadjebbomlmmeahk.tunnel-test.com,56,40,3.8983,0.0,0.283,0.717,0.3214,1,0,5,Tunnel domain
+Mar 27 18:56:55,jfofkgnbijcgehjkiandlajnjcblcigkbkljkajp.tunnel-test.com,56,40,4.1395,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:55,fenlhhcfhdepopmkmofhopjclbgflgaoeeijkihn.tunnel-test.com,56,40,4.169,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 18:56:56,jdldlfklabnefeeecbkombmljopdbnckbohgednm.tunnel-test.com,56,40,4.0441,0.0,0.2453,0.7547,0.3571,1,0,5,Tunnel domain
+Mar 27 18:56:56,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 18:56:58,api-sync-service.info,21,16,3.6897,0.0,0.3889,0.6111,0.6667,2,0,1,C2 domains
+Mar 27 18:57:00,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 18:57:03,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 18:57:05,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 18:57:07,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:57:09,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:57:11,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:57:13,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 18:57:15,arnazon.com,11,7,2.914,0.0,0.4,0.6,0.7273,0,0,2,Homograph domains
+Mar 27 18:57:16,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 18:57:18,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 18:57:20,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 18:57:21,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 18:57:23,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 18:57:24,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 18:57:26,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:57:28,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:57:30,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:57:32,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 18:57:37,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 18:57:42,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 18:57:47,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 18:57:52,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 18:57:57,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 18:58:02,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 18:58:07,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 18:58:12,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 18:58:17,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 18:58:22,qvtjdcrc.nonexistent-flood.com,30,8,3.9647,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:58:22,rimshnhs.nonexistent-flood.com,30,8,3.8151,0.0,0.2963,0.7037,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:22,gvalgulk.nonexistent-flood.com,30,8,4.0566,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:23,zqqfurwu.nonexistent-flood.com,30,8,4.0817,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:23,nrwexpbx.nonexistent-flood.com,30,8,3.9232,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:58:23,xdoaqihv.nonexistent-flood.com,30,8,3.9614,0.0,0.3704,0.6296,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:58:23,ktnmifgj.nonexistent-flood.com,30,8,3.8817,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 18:58:23,kiiccpzp.nonexistent-flood.com,30,8,3.8981,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 18:58:23,kkwohayz.nonexistent-flood.com,30,8,4.0947,0.0,0.3333,0.6667,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 18:58:24,aljxscxa.nonexistent-flood.com,30,8,3.8566,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:24,pamyrpus.nonexistent-flood.com,30,8,4.0817,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:24,zqdaykzv.nonexistent-flood.com,30,8,4.1484,0.0,0.2963,0.7037,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 18:58:24,dnjifjlq.nonexistent-flood.com,30,8,3.8402,0.0,0.2963,0.7037,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:24,urlptnzo.nonexistent-flood.com,30,8,3.8947,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:58:25,bfaqfzbe.nonexistent-flood.com,30,8,3.9647,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:58:25,vvciuoya.nonexistent-flood.com,30,8,3.9614,0.0,0.4074,0.5926,0.6,1,1,6,NXDOMAIN flood
+Mar 27 18:58:25,xndkaydm.nonexistent-flood.com,30,8,3.8817,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 18:58:25,jwhdjguw.nonexistent-flood.com,30,8,4.0817,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:25,fepqgubm.nonexistent-flood.com,30,8,4.0566,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:26,cdlyzifm.nonexistent-flood.com,30,8,3.8817,0.0,0.2963,0.7037,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 18:58:26,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 18:58:27,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:58:28,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 18:58:31,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 18:58:33,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:58:35,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 18:58:37,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:58:39,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:58:41,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 18:58:43,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:58:45,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 18:58:46,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 18:58:47,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 18:58:49,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 18:58:51,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 18:58:54,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 18:58:55,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:58:57,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:59:00,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 18:59:02,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 18:59:05,yy9ilkh3s4yf06t.xyz,19,15,3.8269,0.2632,0.0769,0.9231,0.8421,0,0,4,DGA domains
+Mar 27 18:59:06,tcp18qe8h6uvx2ex.xyz,20,16,3.8842,0.25,0.2143,0.7857,0.8,0,0,4,DGA domains
+Mar 27 18:59:06,yecga1dhkuhu6l0x2x.xyz,22,18,3.9706,0.1818,0.2353,0.7647,0.7727,0,0,4,DGA domains
+Mar 27 18:59:07,rubs5y6ptavk6kysyam.xyz,23,19,3.8279,0.1304,0.1579,0.8421,0.6957,0,0,4,DGA domains
+Mar 27 18:59:07,nvtu52dfj2ln92e6y.xyz,21,17,3.9754,0.2857,0.1429,0.8571,0.8095,0,0,4,DGA domains
+Mar 27 18:59:08,bpjtiwrqc94d.xyz,16,12,4.0,0.125,0.0769,0.9231,1.0,0,0,4,DGA domains
+Mar 27 18:59:08,hky2lne4cg4j.xyz,16,12,3.75,0.1875,0.0833,0.9167,0.875,0,0,4,DGA domains
+Mar 27 18:59:09,s5wo6svfi9mlkrd0ms.xyz,22,18,4.1524,0.1818,0.1176,0.8824,0.8636,0,0,4,DGA domains
+Mar 27 18:59:10,s2qrstebjkvyupml6i.xyz,22,18,4.2776,0.0909,0.1579,0.8421,0.9091,0,0,4,DGA domains
+Mar 27 18:59:10,rvnwzzumq3pyn.xyz,17,13,3.5725,0.0588,0.0667,0.9333,0.7647,0,0,4,DGA domains
+Mar 27 18:59:11,g6svwghb5oil6ql4dye.xyz,23,19,4.1757,0.1739,0.1667,0.8333,0.8261,0,0,4,DGA domains
+Mar 27 18:59:11,awawnsss37.xyz,14,10,3.182,0.1429,0.1818,0.8182,0.7143,0,0,0,Normal
+Mar 27 18:59:12,7ajmouc4lx0ac1kgp6.xyz,22,18,4.1867,0.2273,0.25,0.75,0.8636,0,0,4,DGA domains
+Mar 27 18:59:13,un8ycwma07l.xyz,15,11,3.7736,0.2,0.1818,0.8182,0.9333,0,0,4,DGA domains
+Mar 27 18:59:13,tds6qkqyza.xyz,14,10,3.3788,0.0714,0.0833,0.9167,0.7857,0,0,4,DGA domains
+Mar 27 18:59:14,helgkaaagglpaefbhpjbibglkdkckidpbcaebepc.tunnel-test.com,56,40,4.138,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:14,fmclkoiiigdhnbhggkgpoiahomphaddnoacfndkn.tunnel-test.com,56,40,4.1485,0.0,0.283,0.717,0.3571,1,0,5,Tunnel domain
+Mar 27 18:59:15,pfgipjdkenfnkfkfadecgphhoaobcfmoimcfoenl.tunnel-test.com,56,40,4.176,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:15,hcliiepfecmoiphmdmjkbnpiojdfmlfondpgafia.tunnel-test.com,56,40,4.1959,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:16,fkjldinimmamjbfnmepoifoamfonolghlmmbpebo.tunnel-test.com,56,40,4.0684,0.0,0.3019,0.6981,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:17,pnacbmgdihoifipomdpnlbhdohgnmjoifembbjlp.tunnel-test.com,56,40,4.1537,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 18:59:17,lbdkahbknilaeaolaijhakbdpimadmdjpdglbjii.tunnel-test.com,56,40,4.1133,0.0,0.3208,0.6792,0.3571,1,0,5,Tunnel domain
+Mar 27 18:59:18,aepfohjbeldjdbhnmghkeepjgihmphbkpmnlocjj.tunnel-test.com,56,40,4.169,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:18,njlpbaigfjldcofdpmfoapoelmppfnhjohblggbd.tunnel-test.com,56,40,4.1625,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 18:59:19,jcgacdeomkkijlphopdjimoppncfjcjgchglibco.tunnel-test.com,56,40,4.1617,0.0,0.2453,0.7547,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:20,anehogglellldgfgkmhfncckelmpknmkjinhckae.tunnel-test.com,56,40,4.0279,0.0,0.2264,0.7736,0.3571,1,0,5,Tunnel domain
+Mar 27 18:59:20,gdkjfgookgpokbncmmblladfgaghmldoikkmhnij.tunnel-test.com,56,40,4.2011,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:21,jlihggikcbiojmablngkbfhblacpdlpjgcopfbgo.tunnel-test.com,56,40,4.2252,0.0,0.2264,0.7736,0.375,1,0,5,Tunnel domain
+Mar 27 18:59:21,ggkkoaehpjkjnpmkcogldihpjihcigkgpdnhighp.tunnel-test.com,56,40,4.0553,0.0,0.2264,0.7736,0.3393,1,0,5,Tunnel domain
+Mar 27 18:59:22,ppdooafanegjbnlkojdekacfahjekmhbaoddlhkd.tunnel-test.com,56,40,4.1385,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 18:59:23,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 18:59:25,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 18:59:27,cdn-content-delivery.xyz,24,20,3.7721,0.0,0.2381,0.7619,0.625,2,0,1,C2 domains
+Mar 27 18:59:29,google-analytics-cdn.net,24,20,3.7202,0.0,0.3333,0.6667,0.5833,2,0,1,C2 domains
+Mar 27 18:59:31,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 18:59:33,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:35,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:37,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:39,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:41,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:43,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:45,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:47,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:49,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 18:59:51,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 18:59:53,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 18:59:55,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 18:59:56,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 18:59:58,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 19:00:00,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 19:00:03,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 19:00:04,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 19:00:06,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 19:00:11,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 19:00:16,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:00:21,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 19:00:26,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:00:31,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:00:36,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:00:41,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 19:00:46,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:00:51,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 19:00:56,wxhyptaq.nonexistent-flood.com,30,8,4.1232,0.0,0.2963,0.7037,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:56,mtruympx.nonexistent-flood.com,30,8,3.9647,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:56,aoumnmsz.nonexistent-flood.com,30,8,3.8281,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:56,iracekho.nonexistent-flood.com,30,8,3.9362,0.0,0.4074,0.5926,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:56,hfonnswb.nonexistent-flood.com,30,8,3.7996,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:57,iqzzbtki.nonexistent-flood.com,30,8,3.9647,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:57,sbtuohnk.nonexistent-flood.com,30,8,3.8947,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:57,egohgiuk.nonexistent-flood.com,30,8,3.9362,0.0,0.4074,0.5926,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:57,xcpmicaa.nonexistent-flood.com,30,8,3.8566,0.0,0.3704,0.6296,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 19:00:57,ljbigapk.nonexistent-flood.com,30,8,4.1484,0.0,0.3333,0.6667,0.6667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:57,oqcbhcyx.nonexistent-flood.com,30,8,3.9362,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:58,uboplwny.nonexistent-flood.com,30,8,3.9866,0.0,0.3333,0.6667,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 19:00:58,lcshvzzz.nonexistent-flood.com,30,8,3.9232,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:58,czuywmdl.nonexistent-flood.com,30,8,4.0151,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:58,ydkffwhe.nonexistent-flood.com,30,8,3.9647,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:00:58,ctftlyxl.nonexistent-flood.com,30,8,3.7232,0.0,0.2593,0.7407,0.5,1,1,6,NXDOMAIN flood
+Mar 27 19:00:59,imvmwysd.nonexistent-flood.com,30,8,3.9232,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:59,rgbbegqv.nonexistent-flood.com,30,8,4.0566,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 19:00:59,dewgxjti.nonexistent-flood.com,30,8,3.8981,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:00:59,eihfvcwp.nonexistent-flood.com,30,8,3.9899,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:07:21,github.com,10,6,3.3219,0.0,0.3333,0.6667,1.0,0,0,0,Normal
+Mar 27 19:07:24,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 19:07:25,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 19:07:26,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 19:07:29,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 19:07:31,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 19:07:33,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 19:07:35,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 19:07:37,google.com,10,6,2.6464,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 19:07:39,reddit.com,10,6,3.1219,0.0,0.3333,0.6667,0.9,0,0,0,Normal
+Mar 27 19:07:40,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 19:07:43,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 19:07:44,wikipedia.org,13,9,3.3347,0.0,0.5,0.5,0.8462,0,0,0,Normal
+Mar 27 19:07:45,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 19:07:47,amazon.com,10,6,2.7219,0.0,0.4444,0.5556,0.7,0,0,0,Normal
+Mar 27 19:07:49,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 19:07:51,facebook.com,12,8,3.0221,0.0,0.4545,0.5455,0.75,0,0,0,Normal
+Mar 27 19:07:53,netflix.com,11,7,3.4594,0.0,0.3,0.7,1.0,0,0,0,Normal
+Mar 27 19:07:56,twitter.com,11,7,3.0272,0.0,0.3,0.7,0.8182,0,0,0,Normal
+Mar 27 19:07:57,youtube.com,11,7,3.0958,0.0,0.5,0.5,0.8182,0,0,0,Normal
+Mar 27 19:07:59,a7xmwc4fvj7.xyz,15,11,3.6402,0.2,0.0909,0.9091,0.8667,0,0,4,DGA domains
+Mar 27 19:08:00,3jep3o00f3.xyz,14,10,3.3249,0.3571,0.25,0.75,0.7857,0,0,4,DGA domains
+Mar 27 19:08:00,1ujsp066bkc0lo.xyz,18,14,3.9477,0.2778,0.1667,0.8333,0.8889,0,0,4,DGA domains
+Mar 27 19:08:01,salez8dt87z48m1z.xyz,20,16,3.6842,0.3,0.1538,0.8462,0.75,0,0,4,DGA domains
+Mar 27 19:08:02,3wwhzggfas.xyz,14,10,3.3788,0.0714,0.0833,0.9167,0.7857,0,0,4,DGA domains
+Mar 27 19:08:02,z4dmxumwgvg7y6.xyz,18,14,3.6144,0.1667,0.0714,0.9286,0.7222,0,0,4,DGA domains
+Mar 27 19:08:03,ya4tvj2vvjf8nn.xyz,18,14,3.5724,0.1667,0.0714,0.9286,0.7222,0,0,4,DGA domains
+Mar 27 19:08:03,7bk1r9zokitmguq9e.xyz,21,17,4.1066,0.1905,0.25,0.75,0.8571,0,0,4,DGA domains
+Mar 27 19:08:04,jjexq89lpd7d33.xyz,18,14,3.7255,0.2778,0.0833,0.9167,0.7778,0,0,4,DGA domains
+Mar 27 19:08:04,c2r4ddinf8pxde7alg.xyz,22,18,4.1524,0.1818,0.1765,0.8235,0.8636,0,0,1,C2 domains
+Mar 27 19:08:05,8oc2c7694ossunratgs.xyz,23,19,4.1429,0.2609,0.25,0.75,0.8261,0,0,1,C2 domains
+Mar 27 19:08:05,zvsy3frlrwvi6jxgn.xyz,21,17,3.9161,0.0952,0.0556,0.9444,0.7619,0,0,4,DGA domains
+Mar 27 19:08:06,su59g4ekwdw5sa.xyz,18,14,3.8366,0.2222,0.2308,0.7692,0.8333,0,0,4,DGA domains
+Mar 27 19:08:07,we69wjiyos48trw.xyz,19,15,3.8924,0.2105,0.2143,0.7857,0.8421,0,0,4,DGA domains
+Mar 27 19:08:07,nweih28rgb6m.xyz,16,12,4.0,0.1875,0.1667,0.8333,1.0,0,0,4,DGA domains
+Mar 27 19:08:08,pemhefgkjmdjnbcpgelhfolfiejjlphblbldjjje.tunnel-test.com,56,40,4.0556,0.0,0.2075,0.7925,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:08,jfjgeehmckflimaeaelcikgkgpnjgofjchkgodhi.tunnel-test.com,56,40,4.1438,0.0,0.283,0.717,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:09,mbblgeibeapknaigajfaganbmjijpongndgnadcl.tunnel-test.com,56,40,4.0833,0.0,0.3019,0.6981,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:10,hpkikhdgbokdeiiojdanagdgcfppljpmgdficpje.tunnel-test.com,56,40,4.2404,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 19:08:10,ijdeonnifjbkfeanmikdapbifoocihifkcichdde.tunnel-test.com,56,40,4.0863,0.0,0.3585,0.6415,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:11,aeponhgngcfhimhjibejiacbfjljbkadjonlpgjb.tunnel-test.com,56,40,4.2152,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 19:08:11,pjgkaajgcolkkcpagndhailjkjbkckdefniiiken.tunnel-test.com,56,40,4.1373,0.0,0.283,0.717,0.375,1,0,5,Tunnel domain
+Mar 27 19:08:12,nkbjhfhaekhmljlanpfeienocjgeoieimnaoacpg.tunnel-test.com,56,40,4.1208,0.0,0.3585,0.6415,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:13,nblkconaoeffmjgkjhbalibbbhmnjgilmdekpaih.tunnel-test.com,56,40,4.2269,0.0,0.2642,0.7358,0.375,1,0,5,Tunnel domain
+Mar 27 19:08:13,gdficedmplnfckoooapdgdcdjhlhaeokeaoemokg.tunnel-test.com,56,40,4.0921,0.0,0.3396,0.6604,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:14,iefcfeaeilcdpeafejeoodjeddibdpnlnmipikkc.tunnel-test.com,56,40,3.9944,0.0,0.3774,0.6226,0.3393,1,0,5,Tunnel domain
+Mar 27 19:08:15,dkbceengnclmibmhaiacefmaffdfafnjdkbdkkok.tunnel-test.com,56,40,4.094,0.0,0.2642,0.7358,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:15,kaegopgleljjhnfidojpdfkpbaichigifpegiioj.tunnel-test.com,56,40,4.1977,0.0,0.3396,0.6604,0.375,1,0,5,Tunnel domain
+Mar 27 19:08:16,lodhflmimecoenldpejacblbfcjgoadogfciedgo.tunnel-test.com,56,40,4.0928,0.0,0.3208,0.6792,0.3571,1,0,5,Tunnel domain
+Mar 27 19:08:16,nlojllnjihljhmdooocielkebpojkmbflipennoh.tunnel-test.com,56,40,3.9602,0.0,0.3019,0.6981,0.3393,1,0,5,Tunnel domain
+Mar 27 19:08:17,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 19:08:19,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 19:08:21,update-windows-service.net,26,22,3.8543,0.0,0.3913,0.6087,0.6154,2,0,1,C2 domains
+Mar 27 19:08:23,api-sync-service.info,21,16,3.6897,0.0,0.3889,0.6111,0.6667,2,0,1,C2 domains
+Mar 27 19:08:25,microsoft-update-cdn.com,24,20,3.8554,0.0,0.3333,0.6667,0.6667,2,0,1,C2 domains
+Mar 27 19:08:27,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 19:08:29,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 19:08:31,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 19:08:33,micros0ft.com,13,9,3.2389,0.0769,0.2727,0.7273,0.7692,0,0,2,Homograph domains
+Mar 27 19:08:35,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 19:08:37,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 19:08:39,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 19:08:40,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 19:08:41,goog1e.com,10,6,2.6464,0.1,0.5,0.5,0.7,0,0,2,Homograph domains
+Mar 27 19:08:43,paypa1.com,10,6,2.9219,0.1,0.375,0.625,0.8,0,0,2,Homograph domains
+Mar 27 19:08:45,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 19:08:46,facebok.com,11,7,3.0958,0.0,0.4,0.6,0.8182,0,0,2,Homograph domains
+Mar 27 19:08:48,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:08:53,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:08:58,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:09:03,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:09:08,x9y8z7.data-drip.net,20,6,3.9219,0.15,0.2857,0.7143,0.8,1,0,3,Slow drip domains
+Mar 27 19:09:13,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:09:18,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:09:23,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:09:28,q1w2e3.slow-exfil.org,21,6,3.9161,0.1429,0.3333,0.6667,0.7619,1,0,3,Slow drip domains
+Mar 27 19:09:33,a1b2c3.exfil-slow.com,21,6,4.0114,0.1429,0.3333,0.6667,0.8095,1,0,3,Slow drip domains
+Mar 27 19:09:38,wzwbnjna.nonexistent-flood.com,30,8,3.9866,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 19:09:38,kreihelk.nonexistent-flood.com,30,8,3.8817,0.0,0.3704,0.6296,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:09:38,wnazpdap.nonexistent-flood.com,30,8,3.9736,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:38,xwtfjgkr.nonexistent-flood.com,30,8,4.0566,0.0,0.2593,0.7407,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 19:09:39,tzefckxn.nonexistent-flood.com,30,8,3.7899,0.0,0.2963,0.7037,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 19:09:39,wucicsyl.nonexistent-flood.com,30,8,3.9232,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:09:39,hwbsnbhv.nonexistent-flood.com,30,8,3.9736,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:39,fdehtbjv.nonexistent-flood.com,30,8,3.9647,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:40,rlsfboom.nonexistent-flood.com,30,8,3.7647,0.0,0.3333,0.6667,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 19:09:40,xnawsjng.nonexistent-flood.com,30,8,3.9199,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:40,pjqltftq.nonexistent-flood.com,30,8,3.8817,0.0,0.2593,0.7407,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:09:40,bboyffkz.nonexistent-flood.com,30,8,3.9362,0.0,0.2963,0.7037,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:40,cvzwvkks.nonexistent-flood.com,30,8,4.0151,0.0,0.2593,0.7407,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:41,drdjpuyp.nonexistent-flood.com,30,8,4.0566,0.0,0.2963,0.7037,0.6333,1,1,6,NXDOMAIN flood
+Mar 27 19:09:41,epzvfpea.nonexistent-flood.com,30,8,3.9484,0.0,0.3704,0.6296,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:41,wpohxipb.nonexistent-flood.com,30,8,3.9614,0.0,0.3333,0.6667,0.6,1,1,6,NXDOMAIN flood
+Mar 27 19:09:41,rfulxtdm.nonexistent-flood.com,30,8,3.8566,0.0,0.2963,0.7037,0.5333,1,1,6,NXDOMAIN flood
+Mar 27 19:09:42,bkkchxii.nonexistent-flood.com,30,8,3.9232,0.0,0.3333,0.6667,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:09:42,yfaoedha.nonexistent-flood.com,30,8,3.8696,0.0,0.4074,0.5926,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:09:42,agrmlcxs.nonexistent-flood.com,30,8,3.9484,0.0,0.2963,0.7037,0.5667,1,1,6,NXDOMAIN flood
+Mar 27 19:20:37,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 19:20:37,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 19:20:37,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal
+Mar 27 19:20:39,daisy.ubuntu.com,16,5,3.5778,0.0,0.4286,0.5714,0.8125,0,0,0,Normal

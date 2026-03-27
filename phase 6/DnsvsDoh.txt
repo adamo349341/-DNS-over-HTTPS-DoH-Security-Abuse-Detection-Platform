@@ -1,0 +1,50 @@
+root@project-VirtualBox:/home/project# python3 final.py doh.csv
+
+=== RESULT ===
+Predicted: C2 domains
+
+Confidence:
+Normal                   : 0.00%
+C2 domains               : 25.00%
+Homograph domains        : 3.00%
+Slow drip domains        : 3.00%
+DGA domains              : 24.00%
+Tunnel domain            : 25.00%
+NXDOMAIN flood           : 20.00%
+
+Extracted features:
+mean_size: 131.5841
+std_size: 96.1767
+min_size: 54.0000
+max_size: 1774.0000
+packet_count: 933.0000
+mean_iat: 0.0224
+std_iat: 0.0268
+duration: 20.8596
+packets_per_second: 44.7277
+root@project-VirtualBox:/home/project# python3 final.py dns.csv
+
+=== RESULT ===
+Predicted: C2 domains
+
+Confidence:
+Normal                   : 0.00%
+C2 domains               : 27.00%
+Homograph domains        : 3.00%
+Slow drip domains        : 27.00%
+DGA domains              : 16.00%
+Tunnel domain            : 8.00%
+NXDOMAIN flood           : 19.00%
+
+Extracted features:
+mean_size: 136.6427
+std_size: 31.5290
+min_size: 99.0000
+max_size: 200.0000
+packet_count: 403.0000
+mean_iat: 0.0508
+std_iat: 0.0175
+duration: 20.4269
+packets_per_second: 19.7289
+root@project-VirtualBox:/home/project# 
+
