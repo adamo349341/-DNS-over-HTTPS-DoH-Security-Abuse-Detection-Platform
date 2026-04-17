@@ -1,0 +1,22 @@
+=== Behavioral Fingerprinting ===
+
+Baseline:
+mean_size: 341.9032
+std_size: 589.8442
+packet_count: 31.0000
+duration: 250.8761
+packets_per_second: 0.1236
+mean_iat: 8.3625
+std_iat: 12.8057
+
+Current:
+mean_size: 205.7830
+std_size: 216.4575
+packet_count: 341.0000
+duration: 31.2228
+packets_per_second: 10.9215
+mean_iat: 0.0918
+std_iat: 0.7915
+
+Anomaly score: 14.4599
+⚠️ Suspicious behavior detected
